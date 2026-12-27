@@ -112,17 +112,19 @@ docker-compose up --build
 cd backend
 python -m venv venv
 venv\Scripts\Activate.ps1
+Copy-Item .env.example .env
 pip install -r requirements.txt
 python seed_admin.py
 uvicorn app.main:app --reload --port 8000
 ```
 
-> **Windows + Python 3.14 note:** If `msgpack` fails to build (missing Visual C++ Build Tools), run:
+> **Windows + Python 3.14 note:** `requirements.txt` includes `sqlalchemy>=2.0.36` and `bcrypt==4.0.1` (for `passlib` compatibility). If `msgpack` fails to build (missing Visual C++ Build Tools), run:
 > ```powershell
 > $env:MSGPACK_PUREPYTHON="1"
 > pip install -r requirements.txt
 > ```
-> Or use Python **3.11–3.13**, which have prebuilt wheels.
+> Or use Python **3.11–3.13**, which have prebuilt wheels for everything.
+> `seed_admin.py` uses direct `bcrypt` hashing and supports optional `ADMIN_USERNAME` / `ADMIN_PASSWORD` env vars.
 
 API docs: `http://localhost:8000/docs`
 
