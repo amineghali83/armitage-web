@@ -1,0 +1,47 @@
+﻿version: "3.8"
+
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./backend/.env
+    volumes:
+      - ./backend:/app
+      - ./backend/armitage.db:/app/armitage.db
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    depends_on:
+      - msf
+    networks:
+      - armitage-net
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./frontend/.env
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    command: npm start
+    depends_on:
+      - backend
+    networks:
+      - armitage-net
+
+  msf:
+    image: metasploitframework/metasploit-framework:latest
+    ports:
+      - "55553:55553"
+    command: msfrpcd -U msf_user -P msf_pass -S -f
+    environment:
+      - MSF_RPC_USER=msf_user
+      - MSF_RPC_PASS=msf_pass
+    networks:
+      - armitage-net
+
+networks:
+  armitage-net:
+    driver: bridge

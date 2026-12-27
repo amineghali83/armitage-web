@@ -1,0 +1,2 @@
+﻿Get-Process -Name node -ErrorAction SilentlyContinue | Stop-Process -Force
+Start-Process "cmd.exe" -ArgumentList("/c", "cd C:\Users\amine\Documents\Cyber-Security\Projects\Armitage\frontend && npm start") -Wait

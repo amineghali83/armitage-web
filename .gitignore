@@ -1,0 +1,44 @@
+# Secrets & environment files
+.env
+backend/.env
+frontend/.env
+*.pem
+*.key
+.ssh/
+backend/.ssh/
+
+# Databases & runtime data
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+armitage.db
+backend/armitage.db
+backend/logs/
+logs/
+sessions/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Node / Frontend (Vite)
+frontend/node_modules/
+node_modules/
+frontend/build/
+frontend/dist/
+dist/
+.vite/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

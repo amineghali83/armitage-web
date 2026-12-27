@@ -1,0 +1,2 @@
+﻿Get-Process -Name "python" | Stop-Process -Force
+Start-Process "cmd.exe" -ArgumentList("/c", "cd", "C:\Users\amine\Documents\Cyber-Security\Projects\Armitage\backend", "&&", "uvicorn", "app.main:app", "--reload", "--port", "8000") -Wait
