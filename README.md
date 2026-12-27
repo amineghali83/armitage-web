@@ -150,9 +150,9 @@ On backend startup, Armitage connects to `msfrpcd` and checks for an active `Exp
 
 ## 🔑 Default Credentials
 
-| Username | Password | Role |
-| -------- | -------- | ---- |
-| `admin` | `admin123` | Admin |
+| Username | Password               | Role  |
+| -------- | -----------------------| ----  |
+| `admin` | `change_me_after_login` | Admin |
 
 **Change the default password immediately after first login.**
 
