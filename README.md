@@ -3,8 +3,11 @@
 
 A full-stack security automation platform inspired by Armitage, built with **Python FastAPI** (backend) and **React + Vite** (frontend), with **Metasploit RPC API** integration for exploit orchestration, real-time Nmap scanning, visual network topology, and live session management.
 
-[![Watch the video](https://img.youtube.com/vi/2L1xUFjbHVI/maxresdefault.jpg)]([https://www.youtube.com/watch?v=VIDEO_ID](https://www.youtube.com/watch?v=2L1xUFjbHVI))
-
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=2L1xUFjbHVI">
+    <img src="https://img.youtube.com/vi/2L1xUFjbHVI/maxresdefault.jpg" alt="Watch the video" width="600" />
+  </a>
+</p>
 ## 🚀 Features
 
 - **Target Management** — Add, edit, tag, and organize targets with parsed Nmap services and automatic sync from active Metasploit sessions
