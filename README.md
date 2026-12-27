@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Armitage-like Security Orchestration Tool
 
 A full-stack security automation platform inspired by Armitage, built with **Python FastAPI** (backend) and **React + Vite** (frontend), with **Metasploit RPC API** integration for exploit orchestration, real-time Nmap scanning, visual network topology, and live session management.
@@ -116,6 +117,13 @@ python seed_admin.py
 uvicorn app.main:app --reload --port 8000
 ```
 
+> **Windows + Python 3.14 note:** If `msgpack` fails to build (missing Visual C++ Build Tools), run:
+> ```powershell
+> $env:MSGPACK_PUREPYTHON="1"
+> pip install -r requirements.txt
+> ```
+> Or use Python **3.11–3.13**, which have prebuilt wheels.
+
 API docs: `http://localhost:8000/docs`
 
 #### 2. Frontend
@@ -207,3 +215,7 @@ This tool is designed for **authorized security testing and legitimate system ad
 ## 📄 License
 
 MIT License. See `LICENSE` for details.
+=======
+# armitage-web
+A full-stack security automation platform inspired by Armitage, built with **Python FastAPI** (backend) and **React + Vite** (frontend), with **Metasploit RPC API** integration for exploit orchestration, real-time Nmap scanning, visual network topology, and live session management.
+>>>>>>> a601e28adc9bfa88a2ae7a4a778b153147d0e5ef
