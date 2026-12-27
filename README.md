@@ -8,6 +8,9 @@ A full-stack security automation platform inspired by Armitage, built with **Pyt
     <img src="https://img.youtube.com/vi/2L1xUFjbHVI/maxresdefault.jpg" alt="Watch the video" width="600" />
   </a>
 </p>
+
+## Setup Video :
+[https://youtu.be/2L1xUFjbHVI](https://youtu.be/2L1xUFjbHVI)
 ## 🚀 Features
 
 - **Target Management** — Add, edit, tag, and organize targets with parsed Nmap services and automatic sync from active Metasploit sessions
